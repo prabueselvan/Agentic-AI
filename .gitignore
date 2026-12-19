@@ -1,0 +1,22 @@
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Kept local: has a .env inside
+06.03 Langchain Agent_ PROITBRIDGE HR Assistant/proitbridge_hr_assistant.zip
+
+# Employee handbook (keep local)
+PROITBRIDGE_Employee_Handbook_2026_1.pdf
+
+# Has its own repository
+Projects/PlayWright/

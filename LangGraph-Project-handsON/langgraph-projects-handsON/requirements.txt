@@ -1,0 +1,8 @@
+langchain
+langsmith
+langchain_core
+langchain_community
+langgraph
+dotenv
+pypdf
+langchain-openai
